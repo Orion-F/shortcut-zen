@@ -2,8 +2,6 @@
 
 A modern, interactive web application for learning advanced keyboard shortcuts that will make you a power user. Built with clean HTML, CSS, and JavaScript featuring a sleek dark-themed glassmorphism design and an intuitive table interface.
 
-![Shortcut Zen Preview](https://via.placeholder.com/800x400/6c63ff/ffffff?text=Shortcut+Zen+Advanced+Shortcuts)
-
 ## ✨ Features
 
 ### 🎓 Advanced Shortcuts Library
@@ -54,75 +52,10 @@ shortcut-zen/
 └── README.md              # Project documentation
 ```
 
-## 🚀 Getting Started
+## 🚀 Live Demo
 
-### Prerequisites
-- A modern web browser (Chrome, Firefox, Safari, Edge)
-- Basic web server (for local development)
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/shortcut-zen.git
-   cd shortcut-zen
-   ```
-
-2. **Serve the files**
-   
-   **Option 1: Using the demo scripts**
-   ```bash
-   # On Windows
-   demo.bat
-   
-   # On Linux/Mac
-   chmod +x demo.sh
-   ./demo.sh
-   ```
-   
-   **Option 2: Using Python (if installed)**
-   ```bash
-   # Python 3
-   python -m http.server 8000
-   
-   # Python 2
-   python -m SimpleHTTPServer 8000
-   ```
-   
-   **Option 3: Using Node.js (if installed)**
-   ```bash
-   npx serve .
-   ```
-   
-   **Option 4: Using Live Server in VS Code**
-   - Install the "Live Server" extension
-   - Right-click on `index.html` and select "Open with Live Server"
-
-3. **Open in browser**
-   ```
-   http://localhost:8000
-   ```
-
-### GitHub Pages Deployment
-
-1. **Push to GitHub**
-   ```bash
-   git add .
-   git commit -m "Initial commit"
-   git push origin main
-   ```
-
-2. **Enable GitHub Pages**
-   - Go to repository Settings
-   - Navigate to Pages section
-   - Select "Deploy from a branch"
-   - Choose "main" branch and "/ (root)" folder
-   - Click Save
-
-3. **Access your live site**
-   ```
-   https://yourusername.github.io/shortcut-zen
-   ```
+Experience Shortcut Zen now:
+**[https://orion-f.github.io/shortcut-zen/](https://orion-f.github.io/shortcut-zen/)**
 
 ## 📱 How to Use
 
@@ -218,6 +151,10 @@ These shortcuts can dramatically improve your computing efficiency once mastered
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
@@ -244,6 +181,6 @@ Shortcut Zen believes that knowing advanced keyboard shortcuts is what separates
 
 ---
 
-**Made with ⚡ by developers, for power users.**
+**Made with ⚡ by Orion Forowycz**
 
 *Star this repo if you found it helpful! ⭐*
